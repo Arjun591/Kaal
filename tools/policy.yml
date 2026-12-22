@@ -1,0 +1,23 @@
+rules:
+  - id: dynamic-python
+    languages: [python]
+    severity: ERROR
+    message: Review dynamic evaluation
+    patterns:
+      - pattern-either:
+          - pattern: eval(...)
+          - pattern: exec(...)
+  - id: unsafe-html
+    languages: [javascript]
+    severity: ERROR
+    message: Review HTML insertion
+    patterns:
+      - pattern-either:
+          - pattern: $X.innerHTML = $Y
+          - pattern: document.write(...)
+          - pattern: eval(...)
+  - id: shell-mode
+    languages: [python]
+    severity: ERROR
+    message: Review shell command
+    pattern: subprocess.$F(..., shell=True, ...)

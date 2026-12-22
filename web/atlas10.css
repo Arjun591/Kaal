@@ -1,0 +1,288 @@
+#archiveSearch {
+  width: 88%;
+  margin: 30px auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 24px 0;
+  border-block: 1px solid var(--line);
+}
+#archiveSearch h2,
+.archiveDesk h2 {
+  font: 500 clamp(32px, 3.6vw, 58px)/1.08 Text;
+  letter-spacing: -0.055em;
+  margin: 8px 0;
+}
+#universal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+  max-width: 660px;
+}
+#universal input {
+  flex: 1;
+  min-width: 175px;
+  background: var(--sheet);
+}
+#dialog:has(.archiveDesk) {
+  width: min(1280px, 96vw);
+  max-width: 96vw;
+  height: 93dvh;
+  max-height: 93dvh;
+  padding: clamp(12px, 3vw, 38px);
+  background: var(--paper);
+}
+:is(#dialog,#page) .archiveDesk button {
+  width: auto;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 22px;
+  font: 500 14px DM;
+  margin: 2px;
+  text-align: center;
+}
+:is(#dialog,#page) .archiveDesk button[aria-pressed="true"],
+.termPick button[aria-pressed="true"] {
+  background: var(--wine);
+  color: var(--ivory);
+}
+.archiveHead,
+.flip,
+.archiveTools,
+.sourceTabs,
+.recordRow,
+.termPick,
+.scoreline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.archiveHead,
+.flip,
+.recordRow {
+  justify-content: space-between;
+}
+.archiveHead > input {
+  width: min(55%, 550px);
+  background: var(--sheet);
+  padding: 15px;
+}
+.sourceTabs {
+  margin: 12px 0 0;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+.sourceSummary {
+  padding: 14px 18px;
+  background: var(--wash);
+  color: var(--ink);
+  font-size: 15px;
+}
+.archiveTools {
+  margin: 14px 0;
+}
+.archiveTools select {
+  max-width: 100%;
+}
+.archiveDesk .kicker,
+.matchCount,
+.recordRow small {
+  color: var(--red);
+  font: 12px Mono;
+}
+.archiveDesk h3 {
+  font: 500 22px/1.27 Text;
+  letter-spacing: -0.03em;
+  text-transform: none;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+.recordRow {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+  gap: 20px;
+}
+.recordRow > div:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.recordRow p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+.recordRow details,
+.caseColumn details {
+  border: 0;
+  margin: 0;
+  padding: 6px 0;
+}
+.archiveDesk summary {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.archiveDesk code {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.flip {
+  margin-top: 20px;
+}
+.caseGrid {
+  display: flex;
+  overflow-x: auto;
+  gap: 18px;
+  align-items: flex-start;
+}
+.caseColumn {
+  background: var(--sheet);
+  padding: 20px;
+  min-width: min(320px, 80vw);
+  flex: 1;
+  border-top: 2px solid var(--red);
+  overflow-wrap: anywhere;
+}
+.caseColumn .missingField {
+  display: block;
+  margin: 10px 0;
+  color: var(--muted);
+}
+.scoreline {
+  display: grid;
+  grid-template-columns: 1fr 2fr 65px;
+  overflow-wrap: anywhere;
+}
+.scoreline progress {
+  width: 100%;
+  accent-color: var(--red);
+}
+.ocrToggle {
+  font-size: 14px;
+  display: block;
+  margin-top: 12px;
+}
+#checker .ocrToggle input {
+  width: auto;
+}
+#query .searchBar button[type="button"] {
+  color: #fff2df;
+  font-size: 13px;
+  border-color: #f5debe66;
+}
+#query .searchBar button[type="button"]:hover {
+  background: #6a2826;
+}
+.documentView h3 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.documentView .archiveTools input {
+  width: 78px;
+}
+.spread {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.pageSide,
+.pageFrame {
+  height: 60dvh;
+  overflow: auto;
+  padding: 12px;
+  background: var(--wash);
+  position: static;
+}
+.pageSide input {
+  width: 100%;
+  background: var(--sheet);
+}
+.pageFrame canvas {
+  display: block;
+  margin: 0 auto;
+  max-width: none !important;
+  box-shadow: 0 3px 12px #27140b25;
+  background: white;
+}
+.thumbs canvas {
+  max-width: 100%;
+  display: block;
+}
+.pdfHits {
+  padding: 10px 0;
+}
+.thumbs small {
+  color: inherit;
+}
+@media (max-width: 1020px) {
+  header {
+    padding-inline: 3%;
+  }
+  nav {
+    gap: 7px;
+  }
+  nav button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  #archiveSearch,
+  .archiveHead {
+    display: block;
+  }
+  .archiveHead > input {
+    width: 100%;
+  }
+  .archiveTools,
+  .sourceTabs {
+    gap: 4px;
+  }
+  .recordRow {
+    display: block;
+  }
+  .spread {
+    display: block;
+  }
+  .pageSide {
+    height: auto;
+    padding: 0;
+  }
+  .thumbs {
+    display: none;
+  }
+  .pdfHits {
+    max-height: 95px;
+    overflow: auto;
+  }
+  .pageFrame {
+    height: 48dvh;
+  }
+  .caseGrid {
+    flex-direction: column;
+  }
+  .caseColumn {
+    min-width: 0;
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  nav {
+    gap: 2px;
+    overflow-x: auto;
+  }
+  nav button {
+    font-size: clamp(11px, 3.2vw, 14px);
+    padding-inline: 1px;
+  }
+  .termPick {
+    gap: 3px;
+  }
+  #universal input {
+    width: 100%;
+  }
+}
+.decisionStep {border-top:1px solid var(--line);padding-block:16px}

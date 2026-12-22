@@ -1,0 +1,4 @@
+246b088f414359637e6403753a1e815caa4bd20e9c645be4b5ef4c89f405aafa  web/vendor/pdf.min.mjs
+88b29a656ecf0b104c2ef1b620be099c523be2a57f27fbb8a42bdac6b8c9a4c0  web/vendor/pdf.worker.min.mjs
+7e404f53537b7f213703112ccecb658f76b2620372e2226eb836e406d65f91e6  web/vendor/sax.mjs
+b7ca4450b19559a1d50eb381adcee94b82449674be4cd17789d9beba7e6122a1  web/vendor/zip.mjs

@@ -1,0 +1,1240 @@
+[
+  {
+    "q": "prospective application of section 143A",
+    "expected": "raja",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "offences before amendment interim compensation",
+    "expected": "raja",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "payment before conviction",
+    "expected": "raja",
+    "kind": "development",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "date when offence was committed",
+    "expected": "raja",
+    "kind": "development",
+    "found": [
+      "raja",
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "development",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "record brief reasons",
+    "expected": "rakesh",
+    "kind": "development",
+    "found": [
+      "trial",
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "prima facie case for interim compensation",
+    "expected": "rakesh",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "does may mean shall",
+    "expected": "rakesh",
+    "kind": "development",
+    "found": [
+      "rakesh",
+      "place",
+      "trial",
+      "deswal",
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "rebuttable presumption",
+    "expected": "base",
+    "kind": "development",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "preponderance of probabilities",
+    "expected": "base",
+    "kind": "development",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "how can accused rebut liability",
+    "expected": "base",
+    "kind": "development",
+    "found": [
+      "director"
+    ],
+    "ok": false
+  },
+  {
+    "q": "territorial jurisdiction of bank branch",
+    "expected": "place",
+    "kind": "development",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "cheque delivered for collection",
+    "expected": "place",
+    "kind": "development",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "where payee maintains account",
+    "expected": "place",
+    "kind": "development",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "location of deposit",
+    "expected": "place",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "retrospective effect section 148",
+    "expected": "deswal",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "appeals against conviction before amendment",
+    "expected": "deswal",
+    "kind": "development",
+    "found": [
+      "deswal",
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "earlier complaint amended appeal provision",
+    "expected": "deswal",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "exceptional circumstances deposit",
+    "expected": "jamboo",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "unjust deprivation of right of appeal",
+    "expected": "jamboo",
+    "kind": "development",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "waiver of twenty percent",
+    "expected": "jamboo",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "consent for compounding",
+    "expected": "settle",
+    "kind": "development",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "complainant unwilling to settle",
+    "expected": "settle",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "article 142 quashing",
+    "expected": "settle",
+    "kind": "development",
+    "found": [],
+    "ok": false
+  },
+  {
+    "q": "specific averments in complaint",
+    "expected": "director",
+    "kind": "development",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "vicarious liability of partner",
+    "expected": "director",
+    "kind": "development",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "who is in charge of company",
+    "expected": "director",
+    "kind": "development",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "convert summary trial to summons trial",
+    "expected": "trial",
+    "kind": "development",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "magistrate must record reasons for conversion",
+    "expected": "trial",
+    "kind": "development",
+    "found": [
+      "trial",
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "accused outside territorial jurisdiction inquiry",
+    "expected": "trial",
+    "kind": "development",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 143A prospective operation",
+    "expected": "raja",
+    "kind": "template",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 143A prospective operation",
+    "expected": "raja",
+    "kind": "template",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 143A of the Negotiable Instruments Act prospective operation",
+    "expected": "raja",
+    "kind": "template",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7143A prospective operation",
+    "expected": "raja",
+    "kind": "template",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 143A of NI Act prospective operation",
+    "expected": "raja",
+    "kind": "template",
+    "found": [
+      "raja"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 143A mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 143A mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 143A of the Negotiable Instruments Act mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7143A mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 143A of NI Act mandatory or discretionary",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 143A prima facie",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 143A prima facie",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 143A of the Negotiable Instruments Act prima facie",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7143A prima facie",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 143A of NI Act prima facie",
+    "expected": "rakesh",
+    "kind": "template",
+    "found": [
+      "rakesh"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 139 rebuttable presumption",
+    "expected": "base",
+    "kind": "template",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 139 rebuttable presumption",
+    "expected": "base",
+    "kind": "template",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 139 of the Negotiable Instruments Act rebuttable presumption",
+    "expected": "base",
+    "kind": "template",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7139 rebuttable presumption",
+    "expected": "base",
+    "kind": "template",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 139 of NI Act rebuttable presumption",
+    "expected": "base",
+    "kind": "template",
+    "found": [
+      "base"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 148 objects and reasons",
+    "expected": "deswal",
+    "kind": "template",
+    "found": [
+      "deswal"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 148 objects and reasons",
+    "expected": "deswal",
+    "kind": "template",
+    "found": [
+      "deswal"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 148 of the Negotiable Instruments Act objects and reasons",
+    "expected": "deswal",
+    "kind": "template",
+    "found": [
+      "deswal"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7148 objects and reasons",
+    "expected": "deswal",
+    "kind": "template",
+    "found": [
+      "deswal"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 148 of NI Act objects and reasons",
+    "expected": "deswal",
+    "kind": "template",
+    "found": [
+      "deswal"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 142 cheque delivered",
+    "expected": "place",
+    "kind": "template",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 142 cheque delivered",
+    "expected": "place",
+    "kind": "template",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 142 of the Negotiable Instruments Act cheque delivered",
+    "expected": "place",
+    "kind": "template",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7142 cheque delivered",
+    "expected": "place",
+    "kind": "template",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 142 of NI Act cheque delivered",
+    "expected": "place",
+    "kind": "template",
+    "found": [
+      "place"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 143 reasons for conversion",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 143 reasons for conversion",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 143 of the Negotiable Instruments Act reasons for conversion",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7143 reasons for conversion",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 143 of NI Act reasons for conversion",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 138 inquiry complaints",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 138 inquiry complaints",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 138 of the Negotiable Instruments Act inquiry complaints",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7138 inquiry complaints",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 138 of NI Act inquiry complaints",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 138 practice directions",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 138 practice directions",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 138 of the Negotiable Instruments Act practice directions",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7138 practice directions",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 138 of NI Act practice directions",
+    "expected": "trial",
+    "kind": "template",
+    "found": [
+      "trial"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 141 specific averments",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 141 specific averments",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 141 of the Negotiable Instruments Act specific averments",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7141 specific averments",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 141 of NI Act specific averments",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 141 affairs of the company",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 141 affairs of the company",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 141 of the Negotiable Instruments Act affairs of the company",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7141 affairs of the company",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 141 of NI Act affairs of the company",
+    "expected": "director",
+    "kind": "template",
+    "found": [
+      "director"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 147 quashed proceedings",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 147 quashed proceedings",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 147 of the Negotiable Instruments Act quashed proceedings",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7147 quashed proceedings",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 147 of NI Act quashed proceedings",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 138 high court error",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 138 high court error",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 138 of the Negotiable Instruments Act high court error",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7138 high court error",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 138 of NI Act high court error",
+    "expected": "settle",
+    "kind": "template",
+    "found": [
+      "settle"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI 148 absolute rule",
+    "expected": "jamboo",
+    "kind": "template",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI Act section 148 absolute rule",
+    "expected": "jamboo",
+    "kind": "template",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Section 148 of the Negotiable Instruments Act absolute rule",
+    "expected": "jamboo",
+    "kind": "template",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "NI \u00a7148 absolute rule",
+    "expected": "jamboo",
+    "kind": "template",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "Sec. 148 of NI Act absolute rule",
+    "expected": "jamboo",
+    "kind": "template",
+    "found": [
+      "jamboo"
+    ],
+    "ok": true
+  },
+  {
+    "q": "IPC 302",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "IPC 302 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "IPC 302 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "IPC 302 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "IPC 302 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 103",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 103 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 103 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 103 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 103 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 999",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 999 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 999 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 999 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 999 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 140",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 140 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 140 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 140 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 140 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 142A",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 142A interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 142A mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 142A deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 142A presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "section 148",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "section 148 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "section 148 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "section 148 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "section 148 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A and NI 148",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A and NI 148 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A and NI 148 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A and NI 148 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A and NI 148 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A(1)",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A(1) interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A(1) mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A(1) deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A(1) presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A as of 2025",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A as of 2025 interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A as of 2025 mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A as of 2025 deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "NI 143A as of 2025 presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 106(2)",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 106(2) interim compensation",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 106(2) mandatory",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 106(2) deposit",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  },
+  {
+    "q": "BNS 106(2) presumption",
+    "expected": null,
+    "kind": "reject",
+    "found": [],
+    "ok": true
+  }
+]

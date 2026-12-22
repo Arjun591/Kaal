@@ -1,0 +1,101 @@
+#overview {
+  max-width: 88%;
+  margin: 18px auto;
+}
+#overview button {
+  border: 0;
+  color: var(--red);
+  padding-left: 0;
+}
+#fileStatus {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--red);
+}
+#deskbar #lineage {
+  border-color: var(--line);
+  color: var(--red);
+}
+dialog:has(.recordBook) {
+  width: min(760px, 94vw);
+}
+.recordBook h2 {
+  font: 500 clamp(29px, 4vw, 44px)/1.08 Text;
+  margin: 10px 0;
+  letter-spacing: -0.045em;
+}
+.recordBook h3 {
+  margin: 26px 0 10px;
+  font: 500 25px Text;
+  text-transform: none;
+  letter-spacing: -0.025em;
+  color: var(--red);
+}
+.countline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  padding: 11px 0;
+  font-size: 15px;
+}
+.countline strong {
+  font: 500 14px Mono;
+  text-align: right;
+  color: var(--red);
+}
+.historyStep {
+  position: relative;
+  margin-left: 8px;
+  padding: 18px 0 18px 24px;
+  border-left: 1px solid var(--red);
+}
+.historyStep:before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 24px;
+  background: var(--red);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.historyStep h3 {
+  margin: 4px 0;
+}
+.historyStep button {
+  margin-top: 10px;
+}
+@media (max-width: 550px) {
+  #deskbar {
+    gap: 4px;
+  }
+  #deskbar button {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  #deskbar #matters {
+    max-width: 40vw;
+  }
+}
+.recordBook .savedClip {
+  overflow-wrap: anywhere;
+}
+.recordBook select,
+.recordBook .fileActions {
+  margin: 14px 0 14px 8px;
+}
+.recordBook .fileActions {
+  justify-content: space-between;
+}
+.recordBook code {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#overview button {
+  background: var(--wash);
+  padding: 12px 20px;
+  border-radius: 30px;
+}

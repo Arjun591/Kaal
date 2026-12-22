@@ -1,0 +1,78 @@
+__pycache__/
+*.pyc
+review.jsonl
+.lastcheck
+STOP
+.env*
+.venv/
+checkpoints/
+private/
+*.jsonl
+archive/
+web/pages/
+web/data.json
+training/output/
+training/data/
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+private/
+
+# Machine learning
+checkpoints/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.joblib
+training/output/
+training/data/
+experiment/roles/
+
+# Legal datasets
+archive/
+sources/
+review/
+web/pages/
+web/index/
+web/data.json
+web/assets/*.jpg
+*.pdf
+*.parquet
+*.sqlite3
+*.db
+*.jsonl
+*.tar
+*.gz
+
+# Dependencies
+web/ml/
+web/ocr/
+web/vendor/
+node_modules/
+
+# Generated records
+release.json
+evaluation/review-queue.csv
+evaluation/local-checks.json
+leads.json
+sources.json
+
+# Other
+uploads/
+exports/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

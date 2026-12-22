@@ -1,0 +1,6 @@
+txt passed
+docx passed
+pdf passed
+broken.docx passed
+excess.pdf passed
+History, queue downloads, metrics, local-only requests passed

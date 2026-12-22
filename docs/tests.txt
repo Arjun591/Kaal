@@ -1,0 +1,45 @@
+test_bad_spans (test_accuracy.Safety.test_bad_spans) ... ok
+test_catalogue_drift (test_accuracy.Safety.test_catalogue_drift) ... ok
+test_dates (test_accuracy.Safety.test_dates) ... ok
+test_missing_receipt (test_accuracy.Safety.test_missing_receipt) ... ok
+test_no_live_certification (test_accuracy.Safety.test_no_live_certification) ... ok
+test_wrong_attribution (test_accuracy.Safety.test_wrong_attribution) ... ok
+test_candidate_spans (test_catalog.CatalogueChecks.test_candidate_spans) ... ok
+test_cv (test_catalog.CatalogueChecks.test_cv) ... ok
+test_review_separation (test_catalog.CatalogueChecks.test_review_separation) ... ok
+test_sections_in_sync (test_catalog.CatalogueChecks.test_sections_in_sync) ... ok
+test_splits (test_catalog.CatalogueChecks.test_splits) ... ok
+test_boundary (test_core.Checks.test_boundary) ... ok
+test_changed (test_core.Checks.test_changed) ... ok
+test_cutover (test_core.Checks.test_cutover) ... ok
+test_files (test_core.Checks.test_files) ... ok
+test_offsets (test_core.Checks.test_offsets) ... ok
+test_oracle_disagreement (test_core.Checks.test_oracle_disagreement) ... ok
+test_pages (test_core.Checks.test_pages) ... ok
+test_reject (test_core.Checks.test_reject) ... ok
+test_role (test_core.Checks.test_role) ... ok
+test_unknown (test_core.Checks.test_unknown) ... ok
+test_valid (test_core.Checks.test_valid) ... ok
+test_event_stops (test_discovery.Discovery.test_event_stops) ... ok
+test_index (test_discovery.Discovery.test_index) ... ok
+test_role_split (test_discovery.Discovery.test_role_split) ... ok
+test_bounds (test_edition.Edition.test_bounds) ... ok
+test_changes (test_edition.Edition.test_changes) ... ok
+test_citation_graph (test_edition.Edition.test_citation_graph) ... ok
+test_insertions (test_edition.Edition.test_insertions) ... ok
+test_target (test_edition.Edition.test_target) ... ok
+test_archive (test_library.LibraryTests.test_archive) ... ok
+test_directory (test_library.LibraryTests.test_directory) ... ok
+test_discovery_only (test_library.LibraryTests.test_discovery_only) ... ok
+test_local_originals (test_library.LibraryTests.test_local_originals) ... ok
+test_review_chain (test_library.LibraryTests.test_review_chain) ... ok
+test_weak_sources (test_training.TrainingTests.test_weak_sources) ... ok
+test_workspace (test_training.TrainingTests.test_workspace) ... ok
+test_all_volumes (test_volumes.EditionChecks.test_all_volumes) ... ok
+test_manifest (test_volumes.EditionChecks.test_manifest) ... ok
+test_role_data (test_volumes.EditionChecks.test_role_data) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 4.994s
+
+OK

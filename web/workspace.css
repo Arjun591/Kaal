@@ -1,0 +1,239 @@
+#deskbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 7px 5.8%;
+  border-bottom: 1px solid var(--line);
+  background: var(--sheet);
+}
+body:not(.read, .research) #deskbar {
+  display: none;
+}
+#deskbar button,
+.decision > button,
+.files button,
+.compareBar button {
+  font: 500 13px DM;
+  border-radius: 20px;
+  padding: 7px 13px;
+}
+#matters {
+  max-width: 33vw;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: var(--wine);
+  color: #ffeacb;
+}
+#pins {
+  display: flex;
+  gap: 6px;
+  overflow: auto;
+  flex: 1;
+  scrollbar-width: thin;
+}
+.pin {
+  display: flex;
+  align-items: center;
+  border-radius: 24px;
+  background: var(--wash);
+  white-space: nowrap;
+}
+.pin button {
+  border: none;
+}
+.pin button:first-child {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#annotate {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  background: var(--wine);
+  color: #fff6e8;
+  border-radius: 28px;
+  padding: 14px 22px;
+  box-shadow: 0 4px 18px #30101033;
+  white-space: nowrap;
+}
+mark {
+  background: #f6d793;
+  color: #361b12;
+  cursor: pointer;
+}
+#modal .files h2 {
+  margin: 8px 0 16px;
+}
+.fileActions,
+.compareBar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.fileActions > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.fileActions select {
+  font-weight: 600;
+}
+.savedClip {
+  border-block-start: 1px solid var(--line);
+  padding: 18px 0;
+  overflow-wrap: anywhere;
+}
+.personal {
+  white-space: pre-wrap;
+}
+.clipText {
+  margin: 12px 0;
+  padding-left: 18px;
+  border-left: 2px solid var(--red);
+  max-height: 28vh;
+  overflow: auto;
+  font: 18px/1.5 Text;
+}
+.compareBar {
+  font: 12px Mono;
+  color: var(--red);
+  margin: 10px 0;
+}
+.compareBar span {
+  margin-right: auto;
+}
+.decision > button {
+  margin: 12px 6px 0 0;
+}
+@media (max-width: 690px) {
+  #deskbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  #matters {
+    max-width: 60vw;
+  }
+  #pins {
+    order: 3;
+    flex-basis: 100%;
+  }
+  #pins:empty {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #scene #dialArt {
+    animation: rotateDial 72s linear infinite;
+  }
+  #scene #birds path {
+    animation: fly 6.5s ease-in-out infinite alternate;
+  }
+  #scene #birds path:nth-child(even) {
+    animation-duration: 9s;
+    animation-delay: -3s;
+  }
+  #scene #sunrise {
+    animation:
+      dawn 2s ease-out both,
+      glow 5s ease-in-out 2s infinite alternate;
+  }
+  .intro em {
+    display: inline-block;
+  }
+  .pin,
+  .savedClip,
+  .compareBar,
+  #annotate:not([hidden]) {
+    animation: fadeIn 0.32s ease both;
+  }
+  #travel #scrub:not([hidden])::-webkit-slider-thumb {
+    animation: beacon 2.8s ease-in-out infinite;
+  }
+  #linked button:hover,
+  #quick button:hover,
+  .decision > button:hover,
+  #prompts button:hover,
+  .leaf:hover {
+    translate: 0 -2px;
+  }
+  #linked button,
+  #quick button,
+  .decision > button,
+  #prompts button,
+  .leaf {
+    transition:
+      translate 0.2s,
+      background-color 0.2s;
+  }
+  .finding:focus,
+  .savedClip:hover {
+    animation: wash 0.7s ease-out;
+  }
+  .decision:hover {
+    box-shadow: 0 10px 25px var(--shade);
+  }
+  .intro:hover em {
+    color: #ffe3a7;
+  }
+}
+@keyframes wash {
+  from {
+    background: #dcb05242;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes glow {
+  from {
+    opacity: 0.54;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes beacon {
+  50% {
+    box-shadow:
+      0 0 0 1px #ffdcad,
+      0 0 0 9px #edc08930,
+      0 0 20px #efb97a66;
+  }
+}
+.citePeek {
+  display: none;
+}
+#linked button:is(:hover, :focus-visible) .citePeek {
+  display: block;
+  margin-top: 10px;
+  padding: 10px;
+  background: var(--sheet);
+  color: var(--ink);
+  border-left: 2px solid var(--red);
+}
+.citePeek > span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  font: 16px/1.45 Text;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .citePeek {
+    animation: fadeIn 0.24s ease-out;
+  }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .intro em {
+    margin-inline-start: 0.2em;
+  }
+}

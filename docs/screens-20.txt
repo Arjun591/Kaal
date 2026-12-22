@@ -1,0 +1,20 @@
+homeBtn 1440 1440
+read 1440 1440
+research 1440 1440
+lint 1440 1440
+graph 1440 1440
+homeBtn 390 390
+read 390 390
+research 390 390
+lint 390 390
+graph 390 390
+homeBtn 320 320
+read 320 320
+research 320 320
+lint 320 320
+graph 320 320
+NI+143A 2018-08-01 not been added
+NI+143A 2018-08-03 not yet in effect
+IPC+302 2024-07-01 savings clause
+NI+142A 2015-06-14 not been added
+NI+143A 2025-08-03 outside the archive

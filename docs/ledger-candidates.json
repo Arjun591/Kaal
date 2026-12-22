@@ -1,0 +1,104 @@
+[
+  {
+    "doc": "amend",
+    "sha256": "c03022b7eb70b3b2c7616cb5ac9486fb013b8ae0ad3dac8e824919ec5c0df8c2",
+    "url": "https://www.stationeryprinting.tn.gov.in/gazette/2019/17_IV_4.pdf",
+    "fetched": "2026-12-18T08:59:21.581005+00:00",
+    "page": 33,
+    "start": 579,
+    "end": 655,
+    "approved": false,
+    "insert": "143A",
+    "after": "143"
+  },
+  {
+    "doc": "amend",
+    "sha256": "c03022b7eb70b3b2c7616cb5ac9486fb013b8ae0ad3dac8e824919ec5c0df8c2",
+    "url": "https://www.stationeryprinting.tn.gov.in/gazette/2019/17_IV_4.pdf",
+    "fetched": "2026-12-18T08:59:21.581005+00:00",
+    "page": 34,
+    "start": 1355,
+    "end": 1430,
+    "approved": false,
+    "insert": "148",
+    "after": "147"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 28,
+    "start": 3722,
+    "end": 3738,
+    "approved": false,
+    "possible_effective_date": "1989-04-01"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 28,
+    "start": 3794,
+    "end": 3809,
+    "approved": false,
+    "possible_effective_date": "2003-02-06"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 28,
+    "start": 3908,
+    "end": 3924,
+    "approved": false,
+    "possible_effective_date": "2003-02-06"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 29,
+    "start": 3655,
+    "end": 3671,
+    "approved": false,
+    "possible_effective_date": "2015-06-15"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 29,
+    "start": 3799,
+    "end": 3814,
+    "approved": false,
+    "possible_effective_date": "2015-06-15"
+  },
+  {
+    "doc": "act15",
+    "sha256": "ed3e9db7f37052a1bc1cd665500910c5e123de888bce0375585e9a766bf38501",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/82bf1927-5e52-4aab-a876-50552c5952cd/content",
+    "fetched": "2026-12-18T09:33:20.436703+00:00",
+    "page": 30,
+    "start": 3809,
+    "end": 3824,
+    "approved": false,
+    "possible_effective_date": "2018-09-01"
+  },
+  {
+    "doc": "am15",
+    "sha256": "74b4adfa79afe8252019ad10a568393d4bf769047646947e9e9b4c88d61a985a",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/06/b344ea7ecd8445972c37c4ffe44f47c8.pdf",
+    "fetched": "2026-12-18T09:33:23.205526+00:00",
+    "page": 39,
+    "start": 1920,
+    "end": 1996,
+    "approved": false,
+    "insert": "142A",
+    "after": "142"
+  }
+]

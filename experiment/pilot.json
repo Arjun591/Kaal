@@ -1,0 +1,283 @@
+{
+  "report": {
+    "heading": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "reasoning": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "order": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    }
+  },
+  "examples": [
+    {
+      "id": "raja.1.263.316",
+      "doc": "raja",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "raja.14.1267.1312",
+      "doc": "raja",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "raja.14.656.948",
+      "doc": "raja",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "raja.4.555.1328",
+      "doc": "raja",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "raja.13.1145.1424",
+      "doc": "raja",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "rakesh.1.160.248",
+      "doc": "rakesh",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "rakesh.18.351.403",
+      "doc": "rakesh",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "rakesh.17.130.465",
+      "doc": "rakesh",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "rakesh.16.200.606",
+      "doc": "rakesh",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "base.1.145.209",
+      "doc": "base",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "base.36.0.125",
+      "doc": "base",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "base.28.0.223",
+      "doc": "base",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "deswal.1.159.256",
+      "doc": "deswal",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "deswal.22.735.953",
+      "doc": "deswal",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "deswal.17.421.996",
+      "doc": "deswal",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "place.1.129.235",
+      "doc": "place",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "place.87.402.548",
+      "doc": "place",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "place.85.0.1173",
+      "doc": "place",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.1.115.184",
+      "doc": "trial",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "trial.27.95.195",
+      "doc": "trial",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "trial.9.840.980",
+      "doc": "trial",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.24.606.808",
+      "doc": "trial",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.24.809.1032",
+      "doc": "trial",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "director.1.171.263",
+      "doc": "director",
+      "target": "heading",
+      "split": "test",
+      "prediction": "heading"
+    },
+    {
+      "id": "director.48.0.153",
+      "doc": "director",
+      "target": "order",
+      "split": "test",
+      "prediction": "order"
+    },
+    {
+      "id": "director.44.55.723",
+      "doc": "director",
+      "target": "reasoning",
+      "split": "test",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "director.45.72.222",
+      "doc": "director",
+      "target": "reasoning",
+      "split": "test",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "settle.1.205.298",
+      "doc": "settle",
+      "target": "heading",
+      "split": "train",
+      "prediction": "heading"
+    },
+    {
+      "id": "settle.13.201.398",
+      "doc": "settle",
+      "target": "order",
+      "split": "train",
+      "prediction": "order"
+    },
+    {
+      "id": "settle.10.149.628",
+      "doc": "settle",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "settle.12.3.496",
+      "doc": "settle",
+      "target": "reasoning",
+      "split": "train",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "jamboo.1.161.278",
+      "doc": "jamboo",
+      "target": "heading",
+      "split": "test",
+      "prediction": "heading"
+    },
+    {
+      "id": "jamboo.5.609.652",
+      "doc": "jamboo",
+      "target": "order",
+      "split": "test",
+      "prediction": "order"
+    },
+    {
+      "id": "jamboo.3.1174.1669",
+      "doc": "jamboo",
+      "target": "reasoning",
+      "split": "test",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "jamboo.4.820.1020",
+      "doc": "jamboo",
+      "target": "reasoning",
+      "split": "test",
+      "prediction": "reasoning"
+    }
+  ],
+  "trainable": 13827
+}

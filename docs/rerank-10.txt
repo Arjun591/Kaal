@@ -1,0 +1,1 @@
+30 {'keyword': {'hit@1': 23, 'hit@3': 27}, 'hybrid': {'hit@1': 25, 'hit@3': 29}, 'semantic': {'hit@1': 25, 'hit@3': 27}, 'neural': {'hit@1': 24, 'hit@3': 30}}

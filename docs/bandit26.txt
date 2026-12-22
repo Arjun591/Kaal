@@ -1,0 +1,95 @@
+Run started:2026-12-21 22:52:04.163173+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: training/build.py:75:4
+74	    ids = sorted(groups)
+75	    random.Random(42).shuffle(ids)
+76	    for i, name in enumerate(["train", "dev", "test"]):
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: training/review.py:14:0
+13	rows = read("test")
+14	random.Random(2026).shuffle(rows)
+15	for row in rows:
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: training/setup_env.py:3:0
+2	
+3	import os, sys, venv, subprocess
+4	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: training/setup_env.py:15:0
+14	    venv.create(env, with_pip=True)
+15	subprocess.check_call(
+16	    [str(exe), "-m", "pip", "install", "-r", str(root / "training/requirements.txt")]
+17	)
+18	subprocess.check_call([str(exe), str(root / "training/train.py"), "check"])
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: training/setup_env.py:18:0
+17	)
+18	subprocess.check_call([str(exe), str(root / "training/train.py"), "check"])
+19	print("Ready. Select Kaal's .venv interpreter for Run Python File.")
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: '[a-z0-9]{2,}'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: training/train.py:60:12
+59	    words = TfidfVectorizer(
+60	        token_pattern=r"[a-z0-9]{2,}", max_features=12000, lowercase=True
+61	    )
+62	    X = words.fit_transform([r["text"] for r in train_rows])
+63	    y = [r["label"] for r in train_rows]
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: '[a-z0-9]{2,}'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: training/train.py:97:17
+96	    vocab = {t: i for i, t in enumerate(m["terms"])}
+97	    vectorizer = TfidfVectorizer(token_pattern=r"[a-z0-9]{2,}", vocabulary=vocab)
+98	    vectorizer.idf_ = np.array(m["idf"])
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 2805
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 7
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 2
+		High: 5
+Files skipped (0):

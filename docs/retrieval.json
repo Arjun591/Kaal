@@ -1,0 +1,552 @@
+{
+  "scores": {
+    "keyword": {
+      "hit@1": 23,
+      "hit@3": 27
+    },
+    "hybrid": {
+      "hit@1": 25,
+      "hit@3": 29
+    },
+    "semantic": {
+      "hit@1": 25,
+      "hit@3": 27
+    }
+  },
+  "rows": [
+    {
+      "q": "prospective application of section 143A",
+      "expected": "raja",
+      "keyword": [
+        "raja",
+        "rakesh"
+      ],
+      "hybrid": [
+        "raja",
+        "rakesh",
+        "trial"
+      ],
+      "semantic": [
+        "raja",
+        "rakesh",
+        "trial"
+      ]
+    },
+    {
+      "q": "offences before amendment interim compensation",
+      "expected": "raja",
+      "keyword": [
+        "raja",
+        "deswal",
+        "trial"
+      ],
+      "hybrid": [
+        "raja",
+        "deswal",
+        "trial"
+      ],
+      "semantic": [
+        "raja",
+        "settle",
+        "deswal"
+      ]
+    },
+    {
+      "q": "payment before conviction",
+      "expected": "raja",
+      "keyword": [
+        "raja",
+        "trial",
+        "deswal"
+      ],
+      "hybrid": [
+        "raja",
+        "deswal",
+        "trial"
+      ],
+      "semantic": [
+        "raja",
+        "rakesh",
+        "base"
+      ]
+    },
+    {
+      "q": "date when offence was committed",
+      "expected": "raja",
+      "keyword": [
+        "raja",
+        "director",
+        "trial"
+      ],
+      "hybrid": [
+        "raja",
+        "settle",
+        "director"
+      ],
+      "semantic": [
+        "raja",
+        "settle",
+        "deswal"
+      ]
+    },
+    {
+      "q": "mandatory or discretionary",
+      "expected": "rakesh",
+      "keyword": [
+        "rakesh"
+      ],
+      "hybrid": [
+        "rakesh",
+        "base",
+        "raja"
+      ],
+      "semantic": [
+        "rakesh",
+        "base",
+        "raja"
+      ]
+    },
+    {
+      "q": "record brief reasons",
+      "expected": "rakesh",
+      "keyword": [
+        "rakesh",
+        "trial",
+        "jamboo"
+      ],
+      "hybrid": [
+        "trial",
+        "rakesh",
+        "jamboo"
+      ],
+      "semantic": [
+        "trial"
+      ]
+    },
+    {
+      "q": "prima facie case for interim compensation",
+      "expected": "rakesh",
+      "keyword": [
+        "raja",
+        "rakesh",
+        "jamboo"
+      ],
+      "hybrid": [
+        "raja",
+        "jamboo",
+        "rakesh"
+      ],
+      "semantic": [
+        "raja",
+        "settle",
+        "director"
+      ]
+    },
+    {
+      "q": "does may mean shall",
+      "expected": "rakesh",
+      "keyword": [
+        "rakesh",
+        "place",
+        "trial"
+      ],
+      "hybrid": [
+        "rakesh",
+        "trial",
+        "place"
+      ],
+      "semantic": [
+        "rakesh",
+        "trial",
+        "raja"
+      ]
+    },
+    {
+      "q": "rebuttable presumption",
+      "expected": "base",
+      "keyword": [
+        "base"
+      ],
+      "hybrid": [
+        "base",
+        "raja"
+      ],
+      "semantic": [
+        "base",
+        "raja"
+      ]
+    },
+    {
+      "q": "preponderance of probabilities",
+      "expected": "base",
+      "keyword": [
+        "base"
+      ],
+      "hybrid": [
+        "base"
+      ],
+      "semantic": [
+        "base"
+      ]
+    },
+    {
+      "q": "how can accused rebut liability",
+      "expected": "base",
+      "keyword": [
+        "director",
+        "raja",
+        "trial"
+      ],
+      "hybrid": [
+        "director",
+        "raja",
+        "base"
+      ],
+      "semantic": [
+        "base",
+        "director",
+        "raja"
+      ]
+    },
+    {
+      "q": "territorial jurisdiction of bank branch",
+      "expected": "place",
+      "keyword": [
+        "place",
+        "trial",
+        "raja"
+      ],
+      "hybrid": [
+        "place",
+        "trial",
+        "raja"
+      ],
+      "semantic": [
+        "place",
+        "trial",
+        "jamboo"
+      ]
+    },
+    {
+      "q": "cheque delivered for collection",
+      "expected": "place",
+      "keyword": [
+        "place",
+        "rakesh",
+        "raja"
+      ],
+      "hybrid": [
+        "place",
+        "rakesh",
+        "raja"
+      ],
+      "semantic": [
+        "place",
+        "rakesh",
+        "raja"
+      ]
+    },
+    {
+      "q": "where payee maintains account",
+      "expected": "place",
+      "keyword": [
+        "place",
+        "settle",
+        "raja"
+      ],
+      "hybrid": [
+        "place",
+        "director",
+        "settle"
+      ],
+      "semantic": [
+        "place",
+        "director",
+        "rakesh"
+      ]
+    },
+    {
+      "q": "location of deposit",
+      "expected": "place",
+      "keyword": [
+        "jamboo",
+        "rakesh"
+      ],
+      "hybrid": [
+        "jamboo",
+        "rakesh",
+        "place"
+      ],
+      "semantic": [
+        "jamboo",
+        "rakesh",
+        "place"
+      ]
+    },
+    {
+      "q": "retrospective effect section 148",
+      "expected": "deswal",
+      "keyword": [
+        "deswal",
+        "jamboo",
+        "raja"
+      ],
+      "hybrid": [
+        "deswal",
+        "jamboo",
+        "raja"
+      ],
+      "semantic": [
+        "raja",
+        "deswal",
+        "jamboo"
+      ]
+    },
+    {
+      "q": "appeals against conviction before amendment",
+      "expected": "deswal",
+      "keyword": [
+        "deswal",
+        "raja",
+        "trial"
+      ],
+      "hybrid": [
+        "deswal",
+        "raja",
+        "trial"
+      ],
+      "semantic": [
+        "deswal",
+        "raja",
+        "settle"
+      ]
+    },
+    {
+      "q": "earlier complaint amended appeal provision",
+      "expected": "deswal",
+      "keyword": [
+        "rakesh",
+        "deswal",
+        "jamboo"
+      ],
+      "hybrid": [
+        "deswal",
+        "jamboo",
+        "rakesh"
+      ],
+      "semantic": [
+        "deswal",
+        "trial",
+        "settle"
+      ]
+    },
+    {
+      "q": "exceptional circumstances deposit",
+      "expected": "jamboo",
+      "keyword": [
+        "director",
+        "jamboo",
+        "settle"
+      ],
+      "hybrid": [
+        "jamboo",
+        "rakesh",
+        "director"
+      ],
+      "semantic": [
+        "jamboo",
+        "rakesh",
+        "place"
+      ]
+    },
+    {
+      "q": "unjust deprivation of right of appeal",
+      "expected": "jamboo",
+      "keyword": [
+        "jamboo"
+      ],
+      "hybrid": [
+        "jamboo",
+        "settle",
+        "deswal"
+      ],
+      "semantic": [
+        "jamboo",
+        "settle",
+        "deswal"
+      ]
+    },
+    {
+      "q": "waiver of twenty percent",
+      "expected": "jamboo",
+      "keyword": [],
+      "hybrid": [
+        "jamboo",
+        "rakesh",
+        "raja"
+      ],
+      "semantic": [
+        "jamboo",
+        "rakesh",
+        "raja"
+      ]
+    },
+    {
+      "q": "consent for compounding",
+      "expected": "settle",
+      "keyword": [
+        "settle"
+      ],
+      "hybrid": [
+        "settle",
+        "jamboo",
+        "rakesh"
+      ],
+      "semantic": [
+        "settle",
+        "jamboo",
+        "rakesh"
+      ]
+    },
+    {
+      "q": "complainant unwilling to settle",
+      "expected": "settle",
+      "keyword": [
+        "director",
+        "settle",
+        "raja"
+      ],
+      "hybrid": [
+        "director",
+        "raja",
+        "jamboo"
+      ],
+      "semantic": [
+        "director",
+        "jamboo",
+        "trial"
+      ]
+    },
+    {
+      "q": "article 142 quashing",
+      "expected": "settle",
+      "keyword": [
+        "settle",
+        "place"
+      ],
+      "hybrid": [
+        "settle",
+        "place",
+        "deswal"
+      ],
+      "semantic": [
+        "settle",
+        "deswal",
+        "raja"
+      ]
+    },
+    {
+      "q": "specific averments in complaint",
+      "expected": "director",
+      "keyword": [
+        "director",
+        "place"
+      ],
+      "hybrid": [
+        "director",
+        "place",
+        "trial"
+      ],
+      "semantic": [
+        "director",
+        "trial",
+        "jamboo"
+      ]
+    },
+    {
+      "q": "vicarious liability of partner",
+      "expected": "director",
+      "keyword": [
+        "director"
+      ],
+      "hybrid": [
+        "director",
+        "settle"
+      ],
+      "semantic": [
+        "director",
+        "settle"
+      ]
+    },
+    {
+      "q": "who is in charge of company",
+      "expected": "director",
+      "keyword": [
+        "director"
+      ],
+      "hybrid": [
+        "director"
+      ],
+      "semantic": [
+        "director"
+      ]
+    },
+    {
+      "q": "convert summary trial to summons trial",
+      "expected": "trial",
+      "keyword": [
+        "trial",
+        "raja",
+        "rakesh"
+      ],
+      "hybrid": [
+        "trial",
+        "raja",
+        "rakesh"
+      ],
+      "semantic": [
+        "trial",
+        "raja",
+        "settle"
+      ]
+    },
+    {
+      "q": "magistrate must record reasons for conversion",
+      "expected": "trial",
+      "keyword": [
+        "trial",
+        "rakesh",
+        "raja"
+      ],
+      "hybrid": [
+        "trial",
+        "deswal",
+        "rakesh"
+      ],
+      "semantic": [
+        "trial",
+        "settle",
+        "deswal"
+      ]
+    },
+    {
+      "q": "accused outside territorial jurisdiction inquiry",
+      "expected": "trial",
+      "keyword": [
+        "trial",
+        "place",
+        "director"
+      ],
+      "hybrid": [
+        "trial",
+        "director",
+        "settle"
+      ],
+      "semantic": [
+        "trial",
+        "settle",
+        "raja"
+      ]
+    }
+  ]
+}

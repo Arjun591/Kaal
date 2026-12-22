@@ -1,0 +1,282 @@
+{
+  "report": {
+    "heading": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9411764705882353,
+      "support": 9.0
+    },
+    "reasoning": {
+      "precision": 0.8947368421052632,
+      "recall": 1.0,
+      "f1-score": 0.9444444444444444,
+      "support": 17.0
+    },
+    "order": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9411764705882353,
+      "support": 9.0
+    },
+    "accuracy": 0.9428571428571428,
+    "macro avg": {
+      "precision": 0.9649122807017544,
+      "recall": 0.9259259259259259,
+      "f1-score": 0.9422657952069716,
+      "support": 35.0
+    },
+    "weighted avg": {
+      "precision": 0.9488721804511278,
+      "recall": 0.9428571428571428,
+      "f1-score": 0.9427637721755369,
+      "support": 35.0
+    }
+  },
+  "examples": [
+    {
+      "id": "raja.1.263.316",
+      "doc": "raja",
+      "target": "heading",
+      "held_out": "raja",
+      "prediction": "heading"
+    },
+    {
+      "id": "raja.14.1267.1312",
+      "doc": "raja",
+      "target": "order",
+      "held_out": "raja",
+      "prediction": "order"
+    },
+    {
+      "id": "raja.14.656.948",
+      "doc": "raja",
+      "target": "reasoning",
+      "held_out": "raja",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "raja.4.555.1328",
+      "doc": "raja",
+      "target": "reasoning",
+      "held_out": "raja",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "raja.13.1145.1424",
+      "doc": "raja",
+      "target": "reasoning",
+      "held_out": "raja",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "rakesh.1.160.248",
+      "doc": "rakesh",
+      "target": "heading",
+      "held_out": "rakesh",
+      "prediction": "heading"
+    },
+    {
+      "id": "rakesh.18.351.403",
+      "doc": "rakesh",
+      "target": "order",
+      "held_out": "rakesh",
+      "prediction": "order"
+    },
+    {
+      "id": "rakesh.17.130.465",
+      "doc": "rakesh",
+      "target": "reasoning",
+      "held_out": "rakesh",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "rakesh.16.200.606",
+      "doc": "rakesh",
+      "target": "reasoning",
+      "held_out": "rakesh",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "base.1.145.209",
+      "doc": "base",
+      "target": "heading",
+      "held_out": "base",
+      "prediction": "heading"
+    },
+    {
+      "id": "base.36.0.125",
+      "doc": "base",
+      "target": "order",
+      "held_out": "base",
+      "prediction": "order"
+    },
+    {
+      "id": "base.28.0.223",
+      "doc": "base",
+      "target": "reasoning",
+      "held_out": "base",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "deswal.1.159.256",
+      "doc": "deswal",
+      "target": "heading",
+      "held_out": "deswal",
+      "prediction": "heading"
+    },
+    {
+      "id": "deswal.22.735.953",
+      "doc": "deswal",
+      "target": "order",
+      "held_out": "deswal",
+      "prediction": "order"
+    },
+    {
+      "id": "deswal.17.421.996",
+      "doc": "deswal",
+      "target": "reasoning",
+      "held_out": "deswal",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "place.1.129.235",
+      "doc": "place",
+      "target": "heading",
+      "held_out": "place",
+      "prediction": "heading"
+    },
+    {
+      "id": "place.87.402.548",
+      "doc": "place",
+      "target": "order",
+      "held_out": "place",
+      "prediction": "order"
+    },
+    {
+      "id": "place.85.0.1173",
+      "doc": "place",
+      "target": "reasoning",
+      "held_out": "place",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.1.115.184",
+      "doc": "trial",
+      "target": "heading",
+      "held_out": "trial",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.27.95.195",
+      "doc": "trial",
+      "target": "order",
+      "held_out": "trial",
+      "prediction": "order"
+    },
+    {
+      "id": "trial.9.840.980",
+      "doc": "trial",
+      "target": "reasoning",
+      "held_out": "trial",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.24.606.808",
+      "doc": "trial",
+      "target": "reasoning",
+      "held_out": "trial",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "trial.24.809.1032",
+      "doc": "trial",
+      "target": "reasoning",
+      "held_out": "trial",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "director.1.171.263",
+      "doc": "director",
+      "target": "heading",
+      "held_out": "director",
+      "prediction": "heading"
+    },
+    {
+      "id": "director.48.0.153",
+      "doc": "director",
+      "target": "order",
+      "held_out": "director",
+      "prediction": "order"
+    },
+    {
+      "id": "director.44.55.723",
+      "doc": "director",
+      "target": "reasoning",
+      "held_out": "director",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "director.45.72.222",
+      "doc": "director",
+      "target": "reasoning",
+      "held_out": "director",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "settle.1.205.298",
+      "doc": "settle",
+      "target": "heading",
+      "held_out": "settle",
+      "prediction": "heading"
+    },
+    {
+      "id": "settle.13.201.398",
+      "doc": "settle",
+      "target": "order",
+      "held_out": "settle",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "settle.10.149.628",
+      "doc": "settle",
+      "target": "reasoning",
+      "held_out": "settle",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "settle.12.3.496",
+      "doc": "settle",
+      "target": "reasoning",
+      "held_out": "settle",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "jamboo.1.161.278",
+      "doc": "jamboo",
+      "target": "heading",
+      "held_out": "jamboo",
+      "prediction": "heading"
+    },
+    {
+      "id": "jamboo.5.609.652",
+      "doc": "jamboo",
+      "target": "order",
+      "held_out": "jamboo",
+      "prediction": "order"
+    },
+    {
+      "id": "jamboo.3.1174.1669",
+      "doc": "jamboo",
+      "target": "reasoning",
+      "held_out": "jamboo",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "jamboo.4.820.1020",
+      "doc": "jamboo",
+      "target": "reasoning",
+      "held_out": "jamboo",
+      "prediction": "reasoning"
+    }
+  ]
+}

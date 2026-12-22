@@ -1,0 +1,334 @@
+header {
+  padding-inline: 3.4%;
+  gap: 14px;
+  justify-content: space-between;
+}
+header nav {
+  gap: clamp(4px, 1vw, 18px);
+  margin: 0;
+  flex-wrap: nowrap;
+}
+header nav button {
+  font-size: clamp(13px, 1.04vw, 17px);
+  padding-inline: 3px;
+  white-space: nowrap;
+}
+#shortcuts,
+#intro2,
+.row2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#shortcuts {
+  width: 88%;
+  margin: 30px auto 0;
+  padding: 12px 0 0;
+}
+#shortcuts strong {
+  font: 14px Mono;
+  text-transform: uppercase;
+  margin-right: auto;
+}
+#shortcuts button,
+#intro2 button {
+  border-radius: 32px;
+  padding: 0.6em 1em;
+  font: 14px DM;
+}
+#intro2 {
+  background: var(--wine);
+  color: var(--ivory);
+  padding: 5px 6%;
+  justify-content: center;
+  box-shadow: inset 0 1px #e9be8333;
+  font: 14px DM;
+}
+#intro2 button {
+  background: transparent;
+  color: var(--gold);
+  border-color: #e9be8366;
+  padding: 4px 12px;
+}
+#dialog:has(.studio) {
+  width: min(1300px, 96vw);
+  max-width: 96vw;
+  height: 93dvh;
+  max-height: 93dvh;
+  padding: clamp(16px, 3.4vw, 54px);
+  background: var(--paper);
+  color: var(--ink);
+}
+#dialog:has(.tour2) {
+  height: auto;
+  width: min(640px, 95vw);
+}
+:is(#dialog,#page) .studio button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 100%;
+  width: auto;
+  padding: 9px 15px;
+  margin: 0;
+  font: 500 14px/1.4 DM;
+  text-align: left;
+  border-radius: 24px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+:is(#dialog,#page) .studio button:hover,
+#shortcuts button:hover {
+  background: var(--wine);
+  color: var(--ivory);
+  border-color: var(--wine);
+}
+:is(#dialog,#page) .studio .head2 button {
+  font: 12px Mono;
+  color: var(--red);
+  background: none;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0;
+  border: none;
+}
+.studio .head2 {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+  padding-right: 60px;
+}
+.studio h2 {
+  font: 500 clamp(29px, 3.75vw, 58px)/1.04 Text;
+  letter-spacing: -0.045em;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+.studio h3 {
+  font: 500 clamp(20px, 2vw, 30px)/1.16 Text;
+  margin: 14px 0;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.studio p,
+.studio small,
+.studio code,
+.studio blockquote {
+  overflow-wrap: anywhere;
+}
+.studio .head2 p {
+  max-width: 80ch;
+  color: var(--muted);
+  font-size: 16px;
+}
+.studio .row2 {
+  margin: 12px 0;
+}
+.studio input,
+.studio select,
+.studio textarea {
+  max-width: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  min-width: 0;
+}
+.studio
+  .row2
+  input:not([type="number"], [type="date"], [type="checkbox"], [type="range"]) {
+  flex: 1 1 190px;
+}
+.studio input[type="number"] {
+  width: 80px;
+}
+.studio input[type="checkbox"] {
+  width: auto;
+}
+.studio label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.studio textarea {
+  width: 100%;
+  min-height: 28vh;
+}
+.studio details {
+  margin: 12px 0;
+  padding: 10px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.studio small,
+.studio code {
+  display: block;
+  font: 12px/1.65 Mono;
+  color: var(--red);
+}
+.studio progress {
+  accent-color: var(--red);
+  width: 100%;
+  height: 10px;
+}
+.studio td {
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  font: 14px Mono;
+}
+.studio blockquote,
+.transcript {
+  font: 19px/1.65 Text;
+  margin: 15px 0;
+  max-width: 78ch;
+}
+.studio .meter2 {
+  display: grid;
+  grid-template-columns: 30% 1fr 70px;
+  max-width: 770px;
+  overflow-wrap: anywhere;
+}
+.result2 {
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+}
+.explain2,
+.transcript,
+.pair2 section {
+  padding: 20px;
+  background: var(--wash);
+  border-left: 2px solid var(--red);
+}
+.split2,
+.pair2 {
+  display: grid;
+  grid-template-columns: minmax(0, var(--split, 56%)) minmax(0, 1fr);
+  gap: 22px;
+}
+.pair2 {
+  --split: 49%;
+}
+.split2 > section,
+.split2 > aside {
+  min-width: 0;
+  max-height: 68dvh;
+  overflow: auto;
+  scrollbar-gutter: stable;
+}
+.split2 > aside {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+:is(#dialog,#page) .studio .split2 aside button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  border-radius: 4px;
+}
+.paper2 {
+  overflow: auto;
+  background: #d9d2c4;
+}
+.paper2 canvas {
+  display: block;
+  max-width: none !important;
+}
+.transcript {
+  position: relative;
+  max-height: 18vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  font-size: 17px;
+  padding: 14px;
+}
+.transcript p {
+  margin: 0;
+}
+.transcript.fullText {
+  max-height: 52vh;
+}
+.studio mark {
+  color: #331718;
+  background: #f3cd97;
+}
+.studio .recordRow div {
+  min-width: 0;
+}
+.studio .recordRow h3 {
+  font-size: 21px;
+}
+:is(#dialog,#page) .studio form {
+  float: none;
+  width: 100%;
+  display: flex;
+}
+:is(#dialog,#page) .studio form input {
+  min-width: 0;
+  flex: 1 1 300px;
+  width: auto;
+}
+:is(#dialog,#page) .studio form select {
+  width: auto;
+}
+.pair2 canvas {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 1100px) {
+  header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  header nav {
+    width: 100%;
+    order: 3;
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 15px;
+  }
+  header nav button {
+    flex: none;
+  }
+  #jump {
+    display: inline-block;
+  }
+}
+@media (max-width: 750px) {
+  .split2,
+  .pair2 {
+    display: block;
+  }
+  .split2 > aside {
+    padding: 0;
+    border: 0;
+    max-height: none;
+  }
+  .split2 > section {
+    max-height: 54vh;
+  }
+  .studio .head2 {
+    padding-right: 22px;
+  }
+  .studio td {
+    font-size: 11px;
+    padding: 4px;
+  }
+  .studio h3 {
+    font-size: 19px;
+  }
+  .studio .recordRow {
+    display: block;
+  }
+  .studio .recordRow button {
+    margin-top: 7px;
+  }
+  #shortcuts strong {
+    width: 100%;
+  }
+  .studio table {
+    display: block;
+    overflow: auto;
+  }
+  #intro2 span,
+  .studio input[type="range"] {
+    display: none;
+  }
+}

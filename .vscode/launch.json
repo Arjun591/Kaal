@@ -1,0 +1,63 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start Kaal",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Prepare training environment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/training/setup_env.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Train role model",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/training/train.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Review held-out passages",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/training/review.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Evaluate reviewed labels",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/training/train.py",
+      "args": [
+        "reviewed"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Evaluate automatic labels",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/training/train.py",
+      "args": [
+        "test"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
